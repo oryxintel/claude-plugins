@@ -1,0 +1,49 @@
+{
+  "name": "oryxintel",
+  "owner": {
+    "name": "Oryx Intelligence LLC",
+    "email": "dev@oryxintel.com"
+  },
+  "description": "Oryx Intelligence plugins for Claude Code: oryxflow stops your coding agent building on stale data and records what produced every result; oryxeval makes it prove a prompt, schema or model change is better before it ships; oryxkb gives it your team's data knowledge.",
+  "plugins": [
+    {
+      "name": "oryxflow",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/oryxintel/oryxflow-claude-plugin.git"
+      },
+      "description": "Trustworthy, reproducible AI data analysis in Claude Code - the oryxflow plugin stops your coding agent building on stale data, verifies its own reruns, and records what produced every result.",
+      "author": {
+        "name": "Oryx Intelligence LLC"
+      },
+      "homepage": "https://docs.oryxflow.dev/docs/claude-plugin/",
+      "category": "data-science"
+    },
+    {
+      "name": "oryxeval",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/oryxintel/oryxeval-claude-plugin.git"
+      },
+      "description": "Make your coding agent prove a prompt, schema or model change is better before it ships: evals planned from your diff, baselines from git, intervals and a verdict, cached so re-runs are nearly free.",
+      "author": {
+        "name": "Oryx Intelligence LLC"
+      },
+      "homepage": "https://docs.oryxflow.dev/docs/oryxeval/",
+      "category": "evals"
+    },
+    {
+      "name": "oryxkb",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/oryxintel/oryxkb-claude-plugin.git"
+      },
+      "description": "Gives any data agent your team's data knowledge: dataset cards, settled decisions, change notices and figure citations, through hooks and a skill for the oryxkb command.",
+      "author": {
+        "name": "Oryx Intelligence LLC"
+      },
+      "homepage": "https://docs.oryxflow.dev/docs/oryxkb/",
+      "category": "data-science"
+    }
+  ]
+}
