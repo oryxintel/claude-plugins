@@ -4,7 +4,7 @@
     "name": "Oryx Intelligence LLC",
     "email": "dev@oryxintel.com"
   },
-  "description": "Oryx Intelligence plugins for Claude Code: oryxflow stops your coding agent building on stale data and records what produced every result; oryxeval makes it prove a prompt, schema or model change is better before it ships; oryxkb gives it your team's data knowledge.",
+  "description": "Oryx Intelligence plugins for Claude Code: oryxflow stops your coding agent building on stale data and records what produced every result; oryxllmeval makes it prove a prompt, schema or model change is better before it ships; oryxkb gives it your team's data knowledge.",
   "plugins": [
     {
       "name": "oryxflow",
@@ -20,16 +20,16 @@
       "category": "data-science"
     },
     {
-      "name": "oryxeval",
+      "name": "oryxllmeval",
       "source": {
         "source": "url",
-        "url": "https://github.com/oryxintel/oryxeval-claude-plugin.git"
+        "url": "https://github.com/oryxintel/oryxllmeval-claude-plugin.git"
       },
       "description": "Make your coding agent prove a prompt, schema or model change is better before it ships: evals planned from your diff, baselines from git, intervals and a verdict, cached so re-runs are nearly free.",
       "author": {
         "name": "Oryx Intelligence LLC"
       },
-      "homepage": "https://docs.oryxflow.dev/docs/oryxeval/",
+      "homepage": "https://docs.oryxflow.dev/docs/oryxllmeval/",
       "category": "evals"
     },
     {

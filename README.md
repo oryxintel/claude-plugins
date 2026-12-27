@@ -5,7 +5,7 @@ The `oryxintel` marketplace: one place to install the Oryx Intelligence plugins.
 | Plugin | What it does | Repo |
 | --- | --- | --- |
 | `oryxflow` | Stops your coding agent building on stale data, verifies its reruns, records what produced every result | [oryxflow-claude-plugin](https://github.com/oryxintel/oryxflow-claude-plugin) |
-| `oryxeval` | Makes your agent prove a prompt, schema or model change is better before it ships | [oryxeval-claude-plugin](https://github.com/oryxintel/oryxeval-claude-plugin) |
+| `oryxllmeval` | Makes your agent prove a prompt, schema or model change is better before it ships | [oryxllmeval-claude-plugin](https://github.com/oryxintel/oryxllmeval-claude-plugin) |
 | `oryxkb` | Gives any data agent your team's data knowledge (needs `pip install oryxkb`) | [oryxkb-claude-plugin](https://github.com/oryxintel/oryxkb-claude-plugin) |
 
 ## Install
@@ -13,7 +13,7 @@ The `oryxintel` marketplace: one place to install the Oryx Intelligence plugins.
 ```
 /plugin marketplace add https://github.com/oryxintel/claude-plugins.git
 /plugin install oryxflow@oryxintel
-/plugin install oryxeval@oryxintel
+/plugin install oryxllmeval@oryxintel
 /plugin install oryxkb@oryxintel
 ```
 
